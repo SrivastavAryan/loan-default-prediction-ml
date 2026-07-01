@@ -1,0 +1,17 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
+
+data/raw/
+*.csv
+*.xlsx
+*.zip
+
+*.h5
+*.keras
+*.pkl
+*.joblib

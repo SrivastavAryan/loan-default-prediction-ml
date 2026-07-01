@@ -1,3 +1,4 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SrivastavAryan/loan-default-prediction-ml/blob/main/notebooks/loan_default_prediction_clean.ipynb)
 # Loan Default Prediction - Credit Risk Classification
 
 A machine learning project that predicts loan repayment/default status using borrower, loan, credit-history, and financial features from a LendingClub loan dataset. The project compares a baseline Logistic Regression model and a Multi-Layer Perceptron (MLP), both implemented from scratch, with emphasis on model evaluation under class imbalance.
